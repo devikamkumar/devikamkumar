@@ -38,4 +38,4 @@ Still on the journey. But I show up every day. 💪
 ---
 
 ## 📫 Reach Me
-- Email: your@email.com
+- Email:devikamkumar3425@gmail.com
