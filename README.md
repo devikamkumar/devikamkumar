@@ -21,7 +21,7 @@ Computer Science and Engineering undergraduate passionate about Python, Machine 
 
 ### Core Toolkit
 
-**Languages:** Python, SQL
+**Languages:** Python, SQL, C
 
 **Libraries:** NumPy, Pandas, Matplotlib, Seaborn
 
