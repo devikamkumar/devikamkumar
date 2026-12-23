@@ -14,8 +14,8 @@ Computer Science and Engineering undergraduate passionate about Python, Machine 
 
 | Project                                 | Description                                                                                | Tools                           |
 | :-------------------------------------- | :----------------------------------------------------------------------------------------- | :------------------------------ |
-| **Brain CT Stroke Detection**           | Developing a three-class brain CT image classification framework with visual explanations. | Python, Deep Learning, Grad-CAM |
-| **Context-Aware Notice Prioritization** | Built a system to extract and prioritize college notices.                                  | Python, Flask, SQLite, PyPDF2   |
+| Brain CT Stroke Detection          | Developing a three-class brain CT image classification framework with visual explanations. | Python, Deep Learning, Grad-CAM |
+| [Context-Aware Notice Prioritization](https://github.com/devikamkumar/CANPS_in_Python) | Built a system to extract and prioritize college notices.                                  | Python, Flask, SQLite, PyPDF2   |
 
 ---
 
