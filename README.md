@@ -1,41 +1,32 @@
-# Hi there, I'm Devika M Kumar 👋
+# Hi, I'm Devika M Kumar 👋
 
-🌍 Based in Kerala, India  
-🤖 Passionate about **AI & Machine Learning**  
-🔍 Explorer at heart — I love diving into new tech and figuring out how things work  
-🚀 Currently building projects using **AI agents** and learning every day  
-🎯 Goal: Land a role in the AI/ML field within a year
+Computer Science and Engineering undergraduate passionate about Python, Machine Learning, and building practical AI solutions.
 
----
-
-## 🧠 About Me
-
-I'm someone who understands how things work even if I'm still developing
-my own logic and coding confidence. I learn best when things are explained
-clearly — and once I get it, I get it deeply.
-
-I may not write code from scratch yet, but I can:
-- Read and understand code line by line
-- Build real projects using AI tools and agents
-- Figure out complex tech concepts through exploration
-
-Still on the journey. But I show up every day. 💪
+- **Focus:** Python Software Development, Machine Learning, Deep Learning, and AI
+- **Currently building:** Explainable Deep Learning Framework for Early Stroke Detection using Brain CT Images.
+- **Currently learning:** Machine Learning, Deep Learning, and Model Explainability.
+- **Open to:** AI/ML Internships and Entry-Level Opportunities
+- **Connect:** [GitHub](https://github.com/devikamkumar) · [Email](mailto\:devikamkumar3425@gmail.com)
 
 ---
 
-## 🛠️ Skills & Tools
-- Languages: Python (basics), C (basics)
-- Building with: AI Agents, LLM-based tools
-- Learning: Machine Learning, AI fundamentals
+### Featured Projects
+
+| Project                                 | Description                                                                                | Tools                           |
+| :-------------------------------------- | :----------------------------------------------------------------------------------------- | :------------------------------ |
+| **Brain CT Stroke Detection**           | Developing a three-class brain CT image classification framework with visual explanations. | Python, Deep Learning, Grad-CAM |
+| **Context-Aware Notice Prioritization** | Built a system to extract and prioritize college notices.                                  | Python, Flask, SQLite, PyPDF2   |
 
 ---
 
-## 📌 Currently Working On
-- Strengthening my Python fundamentals
-- Building AI-powered projects
-- Growing my GitHub portfolio
+### Core Toolkit
 
----
+**Languages:** Python, SQL
 
-## 📫 Reach Me
-- Email:devikamkumar3425@gmail.com
+**Libraries:** NumPy, Pandas, Matplotlib, Seaborn
+
+**Machine Learning:** Scikit-learn
+
+**Tools:** Jupyter Notebook, Git, GitHub, VS Code
+
+**Frameworks:** Flask
